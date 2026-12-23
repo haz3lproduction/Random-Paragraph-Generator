@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Piano</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="piano-app">
+        <h1>Digital Piano</h1>
+        <p>Play using your mouse, touch or keyboard.</p>
+
+        <div class="controls">
+            <label>
+                Volume
+                <input type="range" id="volume"
+                       min="0" max="100" value="60">
+            </label>
+
+            <label>
+                Octave
+                <select id="octave">
+                    <option value="-1">Low</option>
+                    <option value="0" selected>Normal</option>
+                    <option value="1">High</option>
+                </select>
+            </label>
+
+            <label>
+                <input type="checkbox" id="sustain">
+                Sustain
+            </label>
+        </div>
+
+        <div class="display">
+            Current note: <span id="note">-</span>
+        </div>
+
+        <div id="piano"></div>
+
+        <p class="instructions">
+            White keys: A S D F G H J K
+            <br>
+            Black keys: W E T Y U
+        </p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
